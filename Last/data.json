@@ -1,0 +1,277 @@
+{
+  "users": [
+    {
+      "username": "Rhedoy",
+      "password": "$2b$12$.qtg99v9yR4Gz2Cf2ZeI..5CkY1iWfmHgL1EtJbgUPo4Xn309WX6e",
+      "recoveryHash": "$2b$10$dAiDOMtFMhsi/WMZGmUCOuVKj50wxyaoOlB1rFRvJuq/Vtd7BnvqG",
+      "role": "admin",
+      "isActive": true,
+      "createdAt": "2026-11-15T06:49:45.088Z",
+      "lastLoginAt": "2026-11-19T08:26:48.032Z",
+      "isMainAdmin": true,
+      "emailVerified": false,
+      "subscription": null
+    },
+    {
+      "username": "tony",
+      "email": "rhedoyrhedoy5@gmail.com",
+      "emailVerified": true,
+      "password": "$2b$12$qEQ0IjhCiPZsIyYYOtekLerH0G7LCvLqWSLE60zX5jmxZGfiNSPmS",
+      "role": "user",
+      "isMainAdmin": false,
+      "isActive": true,
+      "createdAt": "2026-11-15T16:00:34.726Z",
+      "lastLoginAt": "2026-11-19T08:31:08.356Z",
+      "subscription": {
+        "planCode": "premium",
+        "planName": "Premium",
+        "status": "active",
+        "startDate": "2026-11-19",
+        "endDate": "2027-11-19",
+        "price": 4499,
+        "paymentStatus": "awaiting_payment"
+      },
+      "lastFarmAlertEmailDate": "2026-11-19",
+      "lastFarmAlertEmailAt": "2026-11-18T23:09:21.938Z",
+      "profileName": "Ashrafi",
+      "farmName": "আমার Vatar er খামার",
+      "farmLocation": "dhaka",
+      "profileUpdatedAt": "2026-11-18T16:24:13.272Z"
+    },
+    {
+      "username": "Nur",
+      "email": "nhrhedoy2001@gmail.com",
+      "emailVerified": true,
+      "password": "$2b$12$4xpa0iR5tuTWzY///RWTf.dRFHFY7Tfvr.552n8JpeNNvUpLGYaUi",
+      "role": "admin",
+      "isMainAdmin": false,
+      "isActive": true,
+      "createdAt": "2026-11-15T16:10:11.044Z",
+      "lastLoginAt": "2026-11-16T20:10:40.984Z",
+      "subscription": null
+    }
+  ],
+  "animals": [
+    {
+      "owner": "tony",
+      "qrKey": "ac914f441a84242c",
+      "id": "sagol 02",
+      "buyPrice": 15000,
+      "birthDate": "2024-11-18",
+      "lastVaccine": "2026-10-02",
+      "nextVaccine": "2026-11-20",
+      "status": "sold",
+      "logs": [
+        {
+          "date": "2026-11-03",
+          "milk": 2,
+          "price": 50,
+          "expense": 50
+        },
+        {
+          "date": "2026-11-05",
+          "milk": 0,
+          "price": 50,
+          "expense": 36
+        },
+        {
+          "date": "2026-11-10",
+          "milk": 2,
+          "price": 50,
+          "expense": 40
+        },
+        {
+          "date": "2026-11-15",
+          "milk": 3,
+          "price": 40,
+          "expense": 30
+        },
+        {
+          "date": "2026-11-18",
+          "milk": 2,
+          "price": 50,
+          "expense": 40
+        }
+      ],
+      "sellPrice": 18000,
+      "soldDate": "2026-11-18"
+    },
+    {
+      "owner": "tony",
+      "qrKey": "5c9c4981b399503c",
+      "id": "sagol 03",
+      "buyPrice": 12000,
+      "birthDate": "2025-09-24",
+      "lastVaccine": "2026-11-05",
+      "nextVaccine": "2026-11-22",
+      "status": "active",
+      "logs": [
+        {
+          "date": "2026-11-16",
+          "milk": 2,
+          "price": 50,
+          "expense": 30
+        },
+        {
+          "date": "2026-11-17",
+          "milk": 2,
+          "price": 50,
+          "expense": 10
+        },
+        {
+          "date": "2026-11-18",
+          "milk": 3,
+          "price": 2,
+          "expense": 10
+        },
+        {
+          "date": "2026-11-19",
+          "milk": 10,
+          "price": 40,
+          "expense": 10
+        }
+      ],
+      "sellPrice": null,
+      "soldDate": null,
+      "vaccineReminderHistory": [
+        {
+          "dueDate": "2026-11-22",
+          "daysBefore": 3,
+          "sentAt": "2026-11-19T12:20:39.711Z"
+        }
+      ]
+    },
+    {
+      "owner": "tony",
+      "qrKey": "2456332f3e5e2dca",
+      "id": "cow-101",
+      "buyPrice": 5000,
+      "birthDate": "2026-11-01",
+      "lastVaccine": "2026-11-02",
+      "nextVaccine": "2026-11-24",
+      "status": "active",
+      "logs": [
+        {
+          "date": "2026-11-08",
+          "milk": 1,
+          "price": 11,
+          "expense": 1
+        },
+        {
+          "date": "2026-11-15",
+          "milk": 11,
+          "price": 11,
+          "expense": 11
+        },
+        {
+          "date": "2026-11-18",
+          "milk": 1,
+          "price": 11,
+          "expense": 111
+        },
+        {
+          "date": "2026-11-19",
+          "milk": 11,
+          "price": 11,
+          "expense": 111
+        }
+      ],
+      "sellPrice": null,
+      "soldDate": null
+    },
+    {
+      "owner": "tony",
+      "qrKey": "3c8d122cf712395f",
+      "id": "cow-102",
+      "buyPrice": 5000,
+      "birthDate": "2026-11-01",
+      "lastVaccine": "2026-11-02",
+      "nextVaccine": "2026-11-24",
+      "status": "active",
+      "logs": [
+        {
+          "date": "2026-11-03",
+          "milk": 1,
+          "price": 11,
+          "expense": 111
+        },
+        {
+          "date": "2026-11-17",
+          "milk": 1,
+          "price": 11,
+          "expense": 11
+        },
+        {
+          "date": "2026-11-18",
+          "milk": 1,
+          "price": 1,
+          "expense": 11
+        },
+        {
+          "date": "2026-11-28",
+          "milk": 1,
+          "price": 11,
+          "expense": 1
+        }
+      ],
+      "sellPrice": null,
+      "soldDate": null
+    },
+    {
+      "owner": "tony",
+      "qrKey": "6b623811d8982318",
+      "id": "cow-103",
+      "buyPrice": 5000,
+      "birthDate": "2026-11-01",
+      "lastVaccine": "2026-11-02",
+      "nextVaccine": "2026-12-04",
+      "status": "active",
+      "logs": [
+        {
+          "date": "2026-11-07",
+          "milk": 1,
+          "price": 11,
+          "expense": 11
+        },
+        {
+          "date": "2026-11-18",
+          "milk": 1,
+          "price": 11,
+          "expense": 111
+        },
+        {
+          "date": "2026-11-19",
+          "milk": 1,
+          "price": 11,
+          "expense": 111
+        }
+      ],
+      "sellPrice": null,
+      "soldDate": null
+    }
+  ],
+  "system": {
+    "mainAdminConfigured": true,
+    "mainAdminConfiguredAt": "2026-11-15T06:49:45.443Z",
+    "adminAuditLogs": [
+      {
+        "id": "d136219e75730fb8b2278b3ca49b8201",
+        "actor": "Rhedoy",
+        "actorRole": "Main administrator",
+        "action": "admin.status_changed",
+        "target": "Nur",
+        "summary": "Administrator account disabled.",
+        "createdAt": "2026-11-18T16:47:38.376Z"
+      },
+      {
+        "id": "3f51f31ac200fde6e207747fa56ffcdd",
+        "actor": "Rhedoy",
+        "actorRole": "Main administrator",
+        "action": "admin.status_changed",
+        "target": "Nur",
+        "summary": "Administrator account enabled.",
+        "createdAt": "2026-11-18T16:47:43.689Z"
+      }
+    ]
+  }
+}
